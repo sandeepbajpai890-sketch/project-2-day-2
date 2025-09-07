@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <style>
+        body,html{
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            height: 100%;
+            color: white;
+        }
+        .container{
+            display: flex;
+            justify-content: centre;
+            align-items: center;
+            height: 100%;
+            background-color: black;
+        }
+        .box{
+        background-color: #333;
+        text-align: centre;
+        padding: 100px 100px;   
+        border-radius: 20px;
+        border: 5px solid gold;
+        }
+        .box-hover{
+            background-color: #555;
+            transform: scale(1.05);
+        }
+        #profile{
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            border: 2px solid gold;
+        }
+        .button{  
+        }
+        .h2{
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <h2>Krishna Bajpai</h2>
+        <img src="images/krisxx.jpg" alt="Profile Picture" height="200px" width="200px" id="profile">
+        <button>View Projects</button>
+        <button>View Portfolio</button>
+        <div class="img">
+            <img src="images/photo-Copy.jpg" alt="spotify" id="LinkedIn" height="100px" width="100px">
+            <img src="images/photo.jpg" alt="X img" id="X" height="100px" width="100px">
+            <img src="images/photos.jpg" alt="Gitahub img" id="GitHub" height="100px" width="100px">
+        </div>     
+     </div>
+    </div>
+  </body>
+</html>
